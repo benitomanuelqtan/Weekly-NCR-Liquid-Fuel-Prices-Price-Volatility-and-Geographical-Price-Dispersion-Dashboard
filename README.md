@@ -60,7 +60,6 @@ The analysis aims to transform publicly available fuel price monitoring data int
 | Slicers | Interactive filtering by area, company and product |
 | Timeline | Interactive filtering by year, month and days |
 | Dashboard Design | Custom layout determined by the author using Canva |
-| Python | Used for the auditing on output, data match, sales, profits in aggregate output |
 
 ## Nature of Data
 - Source of Data: Department of Energy
