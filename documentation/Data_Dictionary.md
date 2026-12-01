@@ -30,9 +30,18 @@ The dataset includes fuel price information from different retail companies and 
 
 Document each column appearing in your CSV files using the following format:
 
-| Variable Name | Data Type | Unit | Description |
-|---|---|---|---|
-| [Exact column name] | Text / Date / Decimal / Whole Number | Applicable unit | Explanation of what the variable represents. |
+| Variable | 	Type |	Description |
+| ---------- | ---------- | ---------- |
+| week_start | date | Starting date of the week report |
+| week_end | date | End date of the week report |
+| week_label | text | Duration of the week report |
+| area | text | Cities in respect of fuel retailer brands in NCR |
+| product | text | Product Identifiers/Fuel types
+| company | text | Retail Companies of Liquid Fuels in NCR
+| low_price | decimal | Lowest liquid fuel price in fuel types and brands |
+| high_price | decimal | Highest liquid fuel price in fuel types and brands |
+| average | decimal | Average liquid fuel price in fuel types and brands |
+
 
 ### 5. Data Classification
 
@@ -51,9 +60,7 @@ The variables may be classified into the following categories:
 - Fuel price
 - Price increase
 - Price decrease
-- Other calculated price indicators, if applicable
-
-*Note: Include only variables that actually exist in your datasets.*
+- Price Average
 
 ### 6. Data Preparation and Transformation
 
